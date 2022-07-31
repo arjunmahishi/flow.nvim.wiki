@@ -1,6 +1,4 @@
-_(this page is a work in progress)_
-
-`:RunCodeLauncher` is a command that helps manage custom commands powered by this plugin. The launcher is built as a [telescope](https://github.com/nvim-telescope/telescope.nvim) extension. So, to use this, make sure that you have telescope and it's dependencies installed. 
+`:RunCodeLauncher` is a command that helps manage custom commands powered by this plugin. The launcher is built as a [telescope](https://github.com/nvim-telescope/telescope.nvim) extension. This can be used to quickly create/edit/delete custom commands that you want to run while writing code. For example, running tests, compiling, running linters, running the code, etc.
 
 ### Usage
 
